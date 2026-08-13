@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>For You ❤️</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Floating Hearts -->
+  <div id="particles"></div>
+
+  <!-- Music -->
+  <audio id="music" loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <button id="musicBtn" class="music-btn">
+    🎵
+  </button>
+
+
+  <!-- =========================
+       INTRO SCREEN
+  ========================== -->
+
+  <section id="intro" class="screen">
+
+    <div class="intro-content">
+
+      <div class="heart-big">❤️</div>
+
+      <p class="small-text">
+        I made something special for you
+      </p>
+
+      <h1>
+        My Love
+      </h1>
+
+      <p class="subtitle">
+        There is something I've been wanting
+        to tell you for a very long time...
+      </p>
+
+      <button id="startBtn" class="main-btn">
+        Open My Heart
+        <span>♡</span>
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================
+       STORY SCREEN
+  ========================== -->
+
+  <section id="story" class="screen hidden">
+
+    <div class="story-section">
+
+      <p class="eyebrow">
+        OUR STORY
+      </p>
+
+      <h2>
+        Every moment with you<br>
+        means something to me.
+      </h2>
+
+
+      <!-- PHOTO -->
+
+      <div class="photo-card reveal">
+
+        <img
+          src="photo1.jpg"
+          alt="Our special memory"
+        >
+
+        <div class="photo-caption">
+
+          <span>
+            MEMORY
+          </span>
+
+          <p>
+            One of my favourite moments with you ❤️
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <!-- STORY TEXT -->
+
+      <div class="story-text reveal">
+
+        <p>
+          From the moment you came into my life,
+          everything became a little more beautiful.
+        </p>
+
+        <p>
+          Your smile, your laugh, and the little
+          things you do are all memories I want
+          to keep forever.
+        </p>
+
+        <p>
+          And now... I have one very important
+          question to ask you.
+        </p>
+
+      </div>
+
+
+      <button id="proposalBtn" class="main-btn reveal">
+        There's something I want to ask you
+        <span>→</span>
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================
+       PROPOSAL SCREEN
+  ========================== -->
+
+  <section id="proposal" class="screen hidden">
+
+    <div class="proposal-content">
+
+      <div class="ring">
+        💍
+      </div>
+
+      <p class="eyebrow">
+        ONE QUESTION
+      </p>
+
+      <h2>
+        Will you be<br>
+        <span>mine?</span>
+      </h2>
+
+      <p class="proposal-subtitle">
+        I don't need a perfect answer...
+        I just hope it's YES ❤️
+      </p>
+
+
+      <div class="buttons">
+
+        <button id="yesBtn" class="yes-btn">
+          YES ❤️
+        </button>
+
+        <button id="noBtn" class="no-btn">
+          NO
+        </button>
+
+      </div>
+
+      <p id="noMessage" class="no-message"></p>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================
+       SUCCESS SCREEN
+  ========================== -->
+
+  <section id="success" class="screen hidden">
+
+    <div class="success-content">
+
+      <div class="celebration">
+        🎉❤️🎉
+      </div>
+
+      <p class="eyebrow">
+        YOU SAID YES
+      </p>
+
+      <h1>
+        I Knew It!
+      </h1>
+
+      <p class="love-text">
+        You just made me the happiest person
+        in the world. ❤️
+        <br><br>
+        Here's to us, to every memory we've made,
+        and to all the beautiful moments still
+        waiting for us.
+      </p>
+
+
+      <!-- FINAL PHOTO -->
+
+      <div class="final-photo">
+
+        <img
+          src="photo2.jpg"
+          alt="Our beautiful memory"
+        >
+
+      </div>
+
+
+      <h3>
+        Forever & Always ❤️
+      </h3>
+
+      <p class="forever">
+        This is only the beginning...
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- Confetti -->
+  <div id="confetti"></div>
+
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
